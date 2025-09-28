@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "676420302107",
+    "project_id": "medcompanion-c7582",
+    "storage_bucket": "medcompanion-c7582.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:676420302107:android:f19460a69a290dc75d0fbe",
+        "android_client_info": {
+          "package_name": "com.example.med_companion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOth3onWQX1_Z749W-vkOoBSKMKBWEQ74"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
